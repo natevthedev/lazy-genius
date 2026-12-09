@@ -8,7 +8,7 @@ Each skill resides in its own directory and defines its instructions and procedu
 
 Repository Structure
 
-.
+> .
 ├── skill-one/
 
 │   └── SKILL.md
