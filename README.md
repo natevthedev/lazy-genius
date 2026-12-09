@@ -32,4 +32,4 @@ Each skill in this repository is the authoritative implementation for its purpos
 - **Modularity:** Each skill is maintained and reused independently.
 - **Discipline:** Each skill defines its boundaries, execution standards, and completion criteria.
 
-  > Version: 0.1.0
+> Version: 0.1.0
