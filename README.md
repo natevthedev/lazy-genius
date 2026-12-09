@@ -6,12 +6,16 @@ Each skill resides in its own directory and defines its instructions and procedu
 
 ## Repository Structure
 
+Repository Structure
+
 .
 ├── skill-one/
 │   └── SKILL.md
 ├── skill-two/
 │   └── SKILL.md
 └── README.md
+
+Each skill maintains its own SKILL.md and defines its specific instructions, principles, and operating procedures.
 
 ## Installation
 
