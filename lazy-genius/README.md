@@ -1,0 +1,3 @@
+# lazy-genius
+
+An operating discipline for AI agents covering coding, debugging, design, planning, and analysis. It delivers the requested result, verified, through the least complex effective path. The agent selects an execution level (Light, Standard, or Deep) according to risk. It then follows an Interrogate, Plan, Act, Observe, Reflect protocol and prefers reuse, native capability, and minimal change over new code. Safety, privacy, authorization, and verification requirements apply at every level, and completion is claimed only with supporting evidence.
