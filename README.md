@@ -93,5 +93,4 @@ Lazy Genius aims to make agents economical with effort, deliberate in execution,
 
 ---
 
-**Author:** NateVTheDev  
 **Version:** 0.1.0
